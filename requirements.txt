@@ -1,2 +1,2 @@
-GitPython==3.1.41
+GitPython==3.1.54
 ipaddress==1.0.23
